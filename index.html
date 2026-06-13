@@ -1,0 +1,488 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="MAISON ELEVE — Luxury Fashion for Modern Living. Premium Linen, Cotton & Silk Collections." />
+  <title>MAISON ÉLEVÉ — Luxury Fashion</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAVBAR ═══════════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <span class="brand-logo">✦</span>
+        <span class="brand-name">MAISON ÉLEVÉ</span>
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#men">Men</a></li>
+        <li><a href="#women">Women</a></li>
+        <li><a href="#new-arrivals">New Arrivals</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#fabrics">Fabrics</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════════════ MOBILE MENU ═══════════════════════════ -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-close" id="mobileClose" aria-label="Close menu">✕</button>
+    <nav class="mobile-nav">
+      <a href="#home" class="mobile-link">Home</a>
+      <a href="#men" class="mobile-link">Men</a>
+      <a href="#women" class="mobile-link">Women</a>
+      <a href="#new-arrivals" class="mobile-link">New Arrivals</a>
+      <a href="#collections" class="mobile-link">Collections</a>
+      <a href="#fabrics" class="mobile-link">Fabrics</a>
+      <a href="#contact" class="mobile-link">Contact</a>
+    </nav>
+    <div class="mobile-footer-links">
+      <a href="#">About</a>
+      <a href="#">Careers</a>
+      <a href="#">FAQ</a>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════ HERO SLIDER ═══════════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-slider" id="heroSlider">
+      <div class="slide active" style="background-image:url('https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1600&q=80')"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1509631179647-0177331693ae?w=1600&q=80')"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1483985988355-763728e1935b?w=1600&q=80')"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1445205170230-053b83016050?w=1600&q=80')"></div>
+      <div class="slide" style="background-image:url('https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1600&q=80')"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content" id="heroContent">
+      <p class="hero-eyebrow reveal-up">Spring / Summer 2025</p>
+      <h1 class="hero-title reveal-up">Luxury Fashion<br>For Modern Living</h1>
+      <p class="hero-sub reveal-up">Crafted with Premium Fabrics.<br>Designed for Everyday Elegance.</p>
+      <div class="hero-actions reveal-up">
+        <a href="#categories" class="btn btn-light">Shop Collection</a>
+        <a href="#fabrics" class="btn btn-outline-light">Explore Fabrics</a>
+      </div>
+    </div>
+    <div class="hero-controls">
+      <button class="hero-prev" id="heroPrev" aria-label="Previous slide">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="15 18 9 12 15 6"/></svg>
+      </button>
+      <div class="hero-dots" id="heroDots"></div>
+      <button class="hero-next" id="heroNext" aria-label="Next slide">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="9 18 15 12 9 6"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ MARQUEE ═══════════════════════════ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Premium Linen</span><span>✦</span>
+      <span>Luxury Cotton</span><span>✦</span>
+      <span>Handcrafted Silk</span><span>✦</span>
+      <span>Sustainable Fashion</span><span>✦</span>
+      <span>Timeless Elegance</span><span>✦</span>
+      <span>Premium Linen</span><span>✦</span>
+      <span>Luxury Cotton</span><span>✦</span>
+      <span>Handcrafted Silk</span><span>✦</span>
+      <span>Sustainable Fashion</span><span>✦</span>
+      <span>Timeless Elegance</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- ═══════════════════════════ FEATURED CATEGORIES ═══════════════════════════ -->
+  <section class="section categories-section" id="categories">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">Explore</p>
+        <h2 class="section-title">Shop by Category</h2>
+      </div>
+      <div class="categories-grid">
+        <div class="cat-card fade-in" data-cat="Shirts">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?w=600&q=80" alt="Shirts" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <h3>Shirts</h3>
+            <a href="#" class="cat-link">Shop Now →</a>
+          </div>
+        </div>
+        <div class="cat-card fade-in" data-cat="T-Shirts">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80" alt="T-Shirts" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <h3>T-Shirts</h3>
+            <a href="#" class="cat-link">Shop Now →</a>
+          </div>
+        </div>
+        <div class="cat-card fade-in" data-cat="Jeans">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=600&q=80" alt="Jeans" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <h3>Jeans</h3>
+            <a href="#" class="cat-link">Shop Now →</a>
+          </div>
+        </div>
+        <div class="cat-card fade-in" data-cat="Trousers">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?w=600&q=80" alt="Trousers" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <h3>Trousers</h3>
+            <a href="#" class="cat-link">Shop Now →</a>
+          </div>
+        </div>
+        <div class="cat-card fade-in" data-cat="Jackets">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?w=600&q=80" alt="Jackets" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <h3>Jackets</h3>
+            <a href="#" class="cat-link">Shop Now →</a>
+          </div>
+        </div>
+        <div class="cat-card fade-in" data-cat="Co-Ord Sets">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=600&q=80" alt="Co-Ord Sets" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <h3>Co-Ord Sets</h3>
+            <a href="#" class="cat-link">Shop Now →</a>
+          </div>
+        </div>
+        <div class="cat-card fade-in" data-cat="Ethnic Wear">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?w=600&q=80" alt="Ethnic Wear" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <h3>Ethnic Wear</h3>
+            <a href="#" class="cat-link">Shop Now →</a>
+          </div>
+        </div>
+        <div class="cat-card fade-in" data-cat="Formal Wear">
+          <div class="cat-img-wrap">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Formal Wear" loading="lazy" />
+          </div>
+          <div class="cat-info">
+            <h3>Formal Wear</h3>
+            <a href="#" class="cat-link">Shop Now →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FABRIC COLLECTIONS ═══════════════════════════ -->
+  <section class="section fabrics-section" id="fabrics">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">The Material</p>
+        <h2 class="section-title">Fabric Collections</h2>
+        <p class="section-desc">Every piece begins with the finest source material. We select each fabric for its texture, drape, and longevity.</p>
+      </div>
+      <div class="fabrics-grid">
+        <div class="fabric-card fade-in">
+          <div class="fabric-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=700&q=80" alt="Linen" loading="lazy" />
+          </div>
+          <div class="fabric-info">
+            <h3>Linen Collection</h3>
+            <p>Breathable, natural, and effortlessly refined. Our linen is sourced from European mills with generations of expertise.</p>
+            <a href="#" class="fabric-link">Discover →</a>
+          </div>
+        </div>
+        <div class="fabric-card fade-in">
+          <div class="fabric-img-wrap">
+            <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?w=700&q=80" alt="Cotton" loading="lazy" />
+          </div>
+          <div class="fabric-info">
+            <h3>Cotton Collection</h3>
+            <p>Supima and Pima cottons with a thread count that speaks for itself. Soft, durable, and timeless.</p>
+            <a href="#" class="fabric-link">Discover →</a>
+          </div>
+        </div>
+        <div class="fabric-card fade-in">
+          <div class="fabric-img-wrap">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=700&q=80" alt="Silk" loading="lazy" />
+          </div>
+          <div class="fabric-info">
+            <h3>Silk Collection</h3>
+            <p>Mulberry silk woven to a luminous finish. The fabric of ceremony and effortless occasions.</p>
+            <a href="#" class="fabric-link">Discover →</a>
+          </div>
+        </div>
+        <div class="fabric-card fade-in">
+          <div class="fabric-img-wrap">
+            <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?w=700&q=80" alt="Denim" loading="lazy" />
+          </div>
+          <div class="fabric-info">
+            <h3>Denim Collection</h3>
+            <p>Selvedge denim from Japanese looms. Built to age beautifully and develop a character uniquely yours.</p>
+            <a href="#" class="fabric-link">Discover →</a>
+          </div>
+        </div>
+        <div class="fabric-card fade-in">
+          <div class="fabric-img-wrap">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=700&q=80" alt="Premium Blends" loading="lazy" />
+          </div>
+          <div class="fabric-info">
+            <h3>Premium Blends</h3>
+            <p>Proprietary blends engineered for performance and beauty — the innovation behind our most versatile pieces.</p>
+            <a href="#" class="fabric-link">Discover →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ BEST SELLERS ═══════════════════════════ -->
+  <section class="section bestsellers-section" id="collections">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">Curated</p>
+        <h2 class="section-title">Best Sellers</h2>
+      </div>
+      <div class="products-grid" id="productsGrid">
+        <!-- Products injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ NEW ARRIVALS ═══════════════════════════ -->
+  <section class="section new-arrivals-section" id="new-arrivals">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">Just In</p>
+        <h2 class="section-title">New Arrivals</h2>
+      </div>
+    </div>
+    <div class="arrivals-scroll-wrap">
+      <div class="arrivals-track" id="arrivalsTrack">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ LOOKBOOK ═══════════════════════════ -->
+  <section class="section lookbook-section" id="men">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">Editorial</p>
+        <h2 class="section-title">The Lookbook</h2>
+      </div>
+      <div class="lookbook-grid">
+        <div class="look-card look-large fade-in">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=900&q=80" alt="Men's Collection" loading="lazy" />
+          <div class="look-label">
+            <span class="look-tag">Men's Collection</span>
+            <h3>The Modern Gentleman</h3>
+            <a href="#" class="btn btn-light btn-sm">Explore</a>
+          </div>
+        </div>
+        <div class="look-card look-tall fade-in" id="women">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=700&q=80" alt="Women's Collection" loading="lazy" />
+          <div class="look-label">
+            <span class="look-tag">Women's Collection</span>
+            <h3>Feminine & Free</h3>
+            <a href="#" class="btn btn-light btn-sm">Explore</a>
+          </div>
+        </div>
+        <div class="look-card fade-in">
+          <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=700&q=80" alt="Seasonal Fashion" loading="lazy" />
+          <div class="look-label">
+            <span class="look-tag">Seasonal Fashion</span>
+            <h3>Spring Forward</h3>
+            <a href="#" class="btn btn-light btn-sm">Explore</a>
+          </div>
+        </div>
+        <div class="look-card fade-in">
+          <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=700&q=80" alt="Premium Essentials" loading="lazy" />
+          <div class="look-label">
+            <span class="look-tag">Premium Essentials</span>
+            <h3>The Foundation Wardrobe</h3>
+            <a href="#" class="btn btn-light btn-sm">Explore</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ REVIEWS ═══════════════════════════ -->
+  <section class="section reviews-section">
+    <div class="container">
+      <div class="section-header fade-in">
+        <p class="section-eyebrow">Voices</p>
+        <h2 class="section-title">What Our Clients Say</h2>
+      </div>
+      <div class="reviews-carousel" id="reviewsCarousel">
+        <div class="review-track" id="reviewTrack">
+          <!-- Injected by JS -->
+        </div>
+        <div class="reviews-nav">
+          <button class="rev-prev" id="revPrev" aria-label="Previous review">←</button>
+          <button class="rev-next" id="revNext" aria-label="Next review">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ NEWSLETTER ═══════════════════════════ -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-inner fade-in">
+        <p class="section-eyebrow">Stay Connected</p>
+        <h2>Join The Fashion Circle</h2>
+        <p class="newsletter-desc">First access to new collections, private sales, and the stories behind each fabric.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="email" placeholder="Your email address" required aria-label="Email address" />
+          <button type="submit" class="btn btn-dark">Subscribe</button>
+        </form>
+        <p class="newsletter-note">No spam. Unsubscribe anytime.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer" id="contact">
+    <!-- CSS wardrobe hooks decoration -->
+    <div class="footer-hooks" aria-hidden="true">
+      <div class="hook-rail">
+        <div class="hook-set">
+          <div class="hook"><div class="hook-arm"></div><div class="hanging-shirt shirt-1"></div></div>
+          <div class="hook"><div class="hook-arm"></div><div class="hanging-shirt shirt-2"></div></div>
+          <div class="hook"><div class="hook-arm"></div><div class="hanging-jacket jacket-1"></div></div>
+          <div class="hook"><div class="hook-arm"></div><div class="hanging-shirt shirt-3"></div></div>
+          <div class="hook"><div class="hook-arm"></div><div class="hanging-jacket jacket-2"></div></div>
+          <div class="hook"><div class="hook-arm"></div><div class="hanging-shirt shirt-1"></div></div>
+          <div class="hook"><div class="hook-arm"></div><div class="hanging-shirt shirt-2"></div></div>
+          <div class="hook"><div class="hook-arm"></div><div class="hanging-jacket jacket-1"></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-content container">
+      <div class="footer-brand">
+        <div class="footer-logo">✦ MAISON ÉLEVÉ</div>
+        <p>Luxury fashion crafted for those who believe that everyday life deserves elegance.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="#" aria-label="Pinterest">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.03-2.83.19-.77 1.28-5.43 1.28-5.43s-.33-.65-.33-1.62c0-1.52.88-2.66 1.98-2.66.93 0 1.38.7 1.38 1.54 0 .94-.6 2.34-.91 3.65-.26 1.09.54 1.98 1.61 1.98 1.93 0 3.41-2.03 3.41-4.97 0-2.6-1.87-4.42-4.54-4.42-3.09 0-4.91 2.32-4.91 4.72 0 .93.36 1.93.81 2.48.09.11.1.2.07.31l-.3 1.22c-.05.2-.16.24-.37.14-1.39-.65-2.26-2.68-2.26-4.32 0-3.51 2.55-6.74 7.36-6.74 3.86 0 6.86 2.75 6.86 6.42 0 3.83-2.41 6.91-5.76 6.91-1.13 0-2.19-.59-2.55-1.28l-.69 2.58c-.25.97-.93 2.18-1.39 2.92.3.09.62.14.95.14 5.52 0 10-4.48 10-10S17.52 2 12 2z"/></svg>
+          </a>
+          <a href="#" aria-label="Twitter/X">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4l16 16M4 20 20 4"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Our Story</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Press</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="#">Men</a></li>
+          <li><a href="#">Women</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Size Guide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@maisoneleve.com">hello@maisoneleve.com</a></li>
+          <li><a href="tel:+911234567890">+91 12345 67890</a></li>
+          <li>Mon–Sat, 10am–7pm IST</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <p>© 2025 MAISON ÉLEVÉ. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══════════════════════════ CART DRAWER ═══════════════════════════ -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="cart-header">
+      <h3>Your Cart <span id="cartHeaderCount">(0)</span></h3>
+      <button class="cart-close" id="cartClose" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <p>Your cart is empty.</p>
+        <a href="#categories" class="btn btn-dark btn-sm" id="cartShopLink">Start Shopping</a>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <button class="btn btn-dark btn-full">Proceed to Checkout</button>
+      <p class="cart-shipping-note">Complimentary shipping on orders above ₹4,999</p>
+    </div>
+  </aside>
+
+  <!-- ═══════════════════════════ TOAST ═══════════════════════════ -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">✦</span>
+    <span id="toastMsg">Added to cart</span>
+  </div>
+
+  <!-- ═══════════════════════════ QUICK VIEW MODAL ═══════════════════════════ -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="quickViewModal">
+      <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
